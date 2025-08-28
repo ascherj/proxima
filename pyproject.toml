@@ -1,0 +1,15 @@
+[project]
+name = "proxima"
+version = "0.1.0"
+description = "Vector similarity search demo using famous landmarks worldwide"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "faiss-cpu>=1.12.0",
+    "numpy>=2.3.2",
+    "rich>=14.1.0",
+    "typer>=0.16.1",
+]
+
+[project.scripts]
+proxima = "src.main:app"
